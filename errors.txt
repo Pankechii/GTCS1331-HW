@@ -1,0 +1,9 @@
+Bad1:
+The error occurs during compile time
+The name of the class does not match the name of the file.
+Bad2:
+The error occurs during runtime
+A number is being divided  by 0 on line 6, which causes an arithmetic exception.
+Bad3:
+The error occurs during compile time
+A char type is being assigned to a string variable.
